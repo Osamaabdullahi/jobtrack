@@ -358,55 +358,6 @@ To test the job import functionality specifically:
 python manage.py test imports
 ```
 
-## 📖 API Documentation
-
-API documentation is maintained separately so that developers can understand available endpoints, authentication requirements, request formats, and response structures.
-
-Documentation can be found in:
-
-```text
-docs/
-```
-
-## 🗺️ Project Roadmap
-
-### Completed
-
-- [x] Custom user authentication
-- [x] JWT authentication
-- [x] Application management
-- [x] Application statuses
-- [x] Application events
-- [x] Interview management
-- [x] Job URL importing
-- [x] Structured job-data extraction
-- [x] API versioning
-- [x] Backend tests
-
-### Planned
-
-- [ ] Browser extension
-- [ ] Advanced dashboard analytics
-- [ ] Application reminders
-- [ ] Email notifications
-- [ ] More job-board extraction strategies
-- [ ] Improved AI-assisted extraction
-- [ ] Mobile application
-- [ ] Advanced search and filtering
-
-## 🎯 Project Goals
-
-The main goal of JobTrack is to make job searching more organized and less repetitive.
-
-The project focuses on building a backend that is:
-
-- Modular
-- Secure
-- Testable
-- Easy to extend
-- Client-independent
-- Suitable for multiple applications consuming the same API
-
 ## 🤝 Contributing
 
 Contributions are welcome.
