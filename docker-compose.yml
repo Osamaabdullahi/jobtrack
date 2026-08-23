@@ -1,0 +1,11 @@
+services:
+  web:
+    build: .
+    image: jobtrack-backend:latest
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    # No postgres service here on purpose - the app talks to Supabase
+    # PostgreSQL over DATABASE_URL, defined in your .env file.
